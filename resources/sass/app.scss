@@ -1,0 +1,358 @@
+@import 'bootstrap';
+
+.navbar-brand span {
+    font-family: 'Figtree';
+}
+
+@import 'sweetalert2/src/sweetalert2.scss';
+
+.hover-opacity-dark-25 {
+    --bs-bg-opacity: 0.25 !important;
+    transition: 0.15s !important;
+    background: rgba(var(--bs-secondary-rgb), var(--bs-bg-opacity)) !important;
+
+    &:hover {
+        --bs-bg-opacity: 0.15 !important;
+    }
+}
+
+.hover-opacity-100 {
+    --bs-bg-opacity: 0.25;
+    transition: 0.15s;
+    background: rgba(#fff, var(--bs-bg-opacity)) !important;
+
+    &:hover {
+        --bs-bg-opacity: 1;
+    }
+}
+
+.hover-trans:hover {
+    transform: translateY(-5px);
+}
+
+.balance-nav {
+    background: #f0f0ff;
+}
+
+// .d-none-empty:empty {
+//     display: none;
+// }
+
+.row-design {
+    transition: 0.15s !important;
+
+    &:hover {
+        background: papayawhip !important;
+        --bs-bg-opacity: 0.10 !important;
+    }
+}
+
+.mob-not {
+    width: 300px;
+
+    @media (max-width: 768px) {
+        left: 50%;
+        transform: translateX(-58%);
+    }
+}
+
+// Variables for dark mode customization
+$dark-bg: #121212; // Primary background for dark mode
+$dark-bg-body: #1e1e1e; // Background color for body
+$dark-text: #e9ecef; // Light text for dark mode
+$dark-border: #343a40; // Borders in dark mode
+$dark-bg-light: #2a2a2a; // Replacement for bg-light in dark mode
+$dark-bg-primary: #0d6efd; // Adjust for better contrast in dark mode
+$dark-bg-success: #198754;
+$dark-bg-danger: #dc3545;
+$dark-bg-warning: #ffc107;
+$dark-bg-info: #0dcaf0;
+$dark-bg-secondary: #6c757d;
+$dark-bg-dark: #121212; // Custom bg-dark replacement
+$dark-bg-muted: #6c757d;
+$dark-text-light: #f8f9fa; // Adjust text color for bg-light replacements
+$dark-border-muted: #495057;
+$dark-secondary-bg-opacity-10: rgba(108, 117, 125, 0.1); // Custom light transparent secondary
+$dark-primary-bg-opacity-10: rgba(13, 110, 253, 0.1); // Primary
+$dark-success-bg-opacity-10: rgba(25, 135, 84, 0.1); // Success
+$dark-danger-bg-opacity-10: rgba(220, 53, 69, 0.1); // Danger
+$dark-warning-bg-opacity-10: rgba(255, 193, 7, 0.1); // Warning
+$dark-info-bg-opacity-10: rgba(13, 202, 240, 0.1); // Info
+$dark-body-bg-opacity-10: rgba(255, 255, 255, 0.1); // Body text or white backgrounds
+
+
+// Extend Bootstrap's dark theme
+[data-bs-theme="dark"] {
+
+    // Override default classes
+    body {
+        background-color: $dark-bg-body !important;
+        color: $dark-text !important;
+    }
+
+    .bg-white {
+        background-color: $dark-bg !important;
+    }
+
+    .bg-body {
+        background-color: $dark-bg-body !important;
+    }
+
+
+    .text-dark {
+        color: $dark-text !important;
+    }
+
+    .border {
+        border-color: $dark-border !important;
+    }
+
+    // Add custom utility classes if needed
+    .custom-card {
+        background-color: $dark-bg !important;
+        color: $dark-text !important;
+        border-color: $dark-border !important;
+    }
+
+    // Customize components (optional)
+    .navbar {
+        background-color: $dark-bg-body !important;
+        color: $dark-text !important;
+    }
+
+    .dropdown-menu {
+        background-color: $dark-bg !important;
+        color: $dark-text !important;
+    }
+
+    // Override `bg-light`
+    .bg-light {
+        background-color: $dark-bg-light !important;
+        color: $dark-text-light !important;
+    }
+
+    // Adjust default background classes
+    .bg-primary {
+        background-color: $dark-bg-primary !important;
+        color: $dark-text-light !important;
+    }
+
+    .bg-success {
+        background-color: $dark-bg-success !important;
+        color: $dark-text-light !important;
+    }
+
+    .bg-danger {
+        background-color: $dark-bg-danger !important;
+        color: $dark-text-light !important;
+    }
+
+    .bg-warning {
+        background-color: $dark-bg-warning !important;
+        color: #212529 !important; // Ensure dark text for contrast
+    }
+
+    .bg-info {
+        background-color: $dark-bg-info !important;
+        color: $dark-text-light !important;
+    }
+
+    .bg-secondary {
+        background-color: $dark-bg-secondary !important;
+        color: $dark-text-light !important;
+    }
+
+    .bg-dark {
+        background-color: $dark-bg-dark !important;
+        color: $dark-text-light !important;
+    }
+
+    // Border colors for dark mode
+    .border-muted {
+        border-color: $dark-border-muted !important;
+    }
+
+    // Handle muted backgrounds
+    .bg-muted {
+        background-color: $dark-bg-muted !important;
+        color: $dark-text-light !important;
+    }
+
+    .bg-secondary.bg-opacity-10 {
+        background-color: $dark-secondary-bg-opacity-10 !important;
+    }
+
+    .bg-primary.bg-opacity-10 {
+        background-color: $dark-primary-bg-opacity-10 !important;
+    }
+
+    .bg-success.bg-opacity-10 {
+        background-color: $dark-success-bg-opacity-10 !important;
+    }
+
+    .bg-danger.bg-opacity-10 {
+        background-color: $dark-danger-bg-opacity-10 !important;
+    }
+
+    .bg-warning.bg-opacity-10 {
+        background-color: $dark-warning-bg-opacity-10 !important;
+    }
+
+    .bg-info.bg-opacity-10 {
+        background-color: $dark-info-bg-opacity-10 !important;
+    }
+
+    .bg-body.bg-opacity-10 {
+        background-color: $dark-body-bg-opacity-10 !important;
+    }
+
+    .balance-nav {
+        background: #393947 !important;
+    }
+
+    .hover-opacity-100 {
+        background: rgba($dark-bg-body, var(--bs-bg-opacity)) !important;
+    }
+
+    .row-design {
+        &:hover {
+            @extend .bg-body, .bg-opacity-10;
+            // --bs-bg-opacity: 0.10 !important;
+        }
+    }
+
+    .btn-dark {
+        background-color: #343a40; // Adjusted default for dark mode
+        color: #ffffff; // Ensure text is readable
+
+        &:hover {
+            background-color: #495057; // Slightly lighter hover color in dark mode
+            color: #ffffff; // Maintain text visibility
+        }
+
+        &:focus,
+        &:active {
+            background-color: #6c757d; // Lightest for focus/active
+            color: #ffffff;
+        }
+    }
+
+    .text-success {
+        --bs-text-opacity: 1;
+        color: $dark-bg-success !important;
+    }
+
+    .swal2-popup {
+        background-color: #1e1e2f !important; // Dark background
+        color: #eaeaea !important; // Light text color
+        border: 1px solid #444 !important; // Optional border
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.5) !important; // Subtle shadow
+    }
+
+    // Title styling
+    .swal2-title {
+        color: #ffffff !important; // Bright title text
+        font-weight: bold;
+    }
+
+    // Text/HTML container styling
+    .swal2-html-container {
+        color: #c0c0c0 !important; // Softer text for description
+    }
+
+    // Input fields
+    .swal2-input,
+    .swal2-textarea {
+        background-color: #2e2e40 !important; // Input background
+        color: #ffffff !important; // Input text color
+        border: 1px solid #555 !important; // Border for inputs
+    }
+
+    // Buttons
+    .swal2-confirm,
+    .swal2-cancel {
+        font-weight: bold;
+        border-radius: 0.25rem; // Slightly rounded corners
+        padding: 0.5rem 1.25rem; // Adjust padding for consistency
+
+        // Confirm button
+        &.swal2-confirm {
+            background-color: #4caf50 !important; // Green for confirm
+            border-color: #4caf50 !important;
+            color: #ffffff !important;
+
+            &:hover {
+                background-color: #45a049 !important; // Slightly lighter green
+                border-color: #45a049 !important;
+            }
+        }
+
+        // Cancel button
+        &.swal2-cancel {
+            background-color: #6c757d !important; // Neutral gray for cancel
+            border-color: #6c757d !important;
+            color: #ffffff !important;
+
+            &:hover {
+                background-color: #5a6268 !important; // Slightly lighter gray
+                border-color: #5a6268 !important;
+            }
+        }
+    }
+
+    // Progress steps
+    .swal2-progress-steps {
+        color: #ffffff !important; // White for progress steps
+    }
+
+    // Icons
+    .swal2-icon {
+        border-color: #ffffff !important; // White border for icons
+    }
+
+    .swal2-icon.swal2-success {
+        color: #4caf50 !important; // Success icon in green
+    }
+
+    .swal2-icon.swal2-error {
+        color: #f27474 !important; // Error icon in red
+    }
+
+    .swal2-icon.swal2-warning {
+        color: #ffcc00 !important; // Warning icon in yellow
+    }
+
+    .swal2-icon.swal2-info {
+        color: #17a2b8 !important; // Info icon in blue
+    }
+
+    // Footer styling
+    .swal2-footer {
+        color: #b0b0b0 !important; // Subtle footer text
+    }
+
+    .swal2-icon.swal2-success {
+        color: #4caf50 !important; // Green color for success icon
+        border-color: #4caf50 !important;
+
+        // Right circular line
+        .swal2-success-circular-line-right {
+            background-color: #1e1e2f !important; // Match the popup background
+        }
+
+        // Left circular line
+        .swal2-success-circular-line-left {
+            background-color: #1e1e2f !important; // Match the popup background
+        }
+
+        // Checkmark
+        .swal2-success-fix {
+            background-color: #1e1e2f !important; // Align with popup background
+        }
+
+        .swal2-success-line-tip,
+        .swal2-success-line-long {
+            background-color: #4caf50 !important; // Green for checkmark lines
+        }
+    }
+}
